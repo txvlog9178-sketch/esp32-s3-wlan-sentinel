@@ -1,0 +1,22 @@
+{
+  "_comment": "=============================================",
+  "_comment_2": "  DeepSeek AI诊断配置模板",
+  "_comment_3": "  1. 复制本文件为 ai_config.json",
+  "_comment_4": "  2. 填入 DeepSeek API Key",
+  "_comment_5": "  3. 将 enabled 设为 true",
+  "_comment_6": "  获取API Key: https://platform.deepseek.com/api_keys",
+  "_comment_7": "=============================================",
+
+  "enabled": false,
+  "api_key": "",
+  "base_url": "https://api.deepseek.com",
+  "model": "deepseek-chat",
+
+  "auto_trigger_enabled": false,
+  "auto_trigger_interval": 5,
+
+  "max_tokens": 2048,
+  "temperature": 0.3,
+  "timeout": 30,
+  "max_history_rounds": 3
+}

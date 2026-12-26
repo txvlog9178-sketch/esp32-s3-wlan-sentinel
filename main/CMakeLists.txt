@@ -1,0 +1,23 @@
+idf_component_register(
+    SRCS
+        "main.c"
+        "wifi_scanner.c"
+        "mqtt_handler.c"
+        "spi.c"
+        "lcd.c"
+        "key.c"
+        "led.c"
+        "i2c_init.c"
+        "sht3x.c"
+    INCLUDE_DIRS
+        "."
+    REQUIRES
+        nvs_flash
+        esp_wifi
+        esp_netif
+        esp_event
+        mqtt
+        json
+        driver
+)
+component_compile_options(-ffast-math)

@@ -1,0 +1,88 @@
+[
+  {
+    "total_ap": 18,
+    "campus_ap": 7,
+    "timestamp": 120000,
+    "temp": 25.4,
+    "humi": 52.1,
+    "aps": [
+      {"ssid": "Campus-Teach-A1", "rssi": -46, "channel": 1, "level": "优秀", "campus": true},
+      {"ssid": "Campus-Teach-A2", "rssi": -54, "channel": 6, "level": "优秀", "campus": true},
+      {"ssid": "Campus-Lib-B1", "rssi": -61, "channel": 6, "level": "良好", "campus": true},
+      {"ssid": "Campus-Lab-C1", "rssi": -63, "channel": 6, "level": "良好", "campus": true},
+      {"ssid": "Campus-Dorm-D1", "rssi": -72, "channel": 11, "level": "一般", "campus": true},
+      {"ssid": "Campus-Dorm-D2", "rssi": -76, "channel": 6, "level": "较弱", "campus": true},
+      {"ssid": "Campus-Hall-E1", "rssi": -68, "channel": 1, "level": "一般", "campus": true},
+      {"ssid": "Guest-Hotspot-01", "rssi": -79, "channel": 6, "level": "较弱", "campus": false},
+      {"ssid": "Office-AP-02", "rssi": -83, "channel": 11, "level": "较弱", "campus": false}
+    ],
+    "channels": [
+      {"channel": 1, "ap_count": 4, "congestion": 25},
+      {"channel": 6, "ap_count": 10, "congestion": 62},
+      {"channel": 11, "ap_count": 4, "congestion": 20}
+    ],
+    "diagnosis": [
+      {"type": "弱覆盖", "severity": "关注", "message": "校园网 2/7 个 AP 信号低于 -70dBm", "channel": 0},
+      {"type": "信道拥挤", "severity": "关注", "message": "信道 6 承载较多 AP，建议持续观察", "channel": 6}
+    ]
+  },
+  {
+    "total_ap": 22,
+    "campus_ap": 8,
+    "timestamp": 150000,
+    "temp": 25.5,
+    "humi": 51.8,
+    "aps": [
+      {"ssid": "Campus-Teach-A1", "rssi": -47, "channel": 1, "level": "优秀", "campus": true},
+      {"ssid": "Campus-Teach-A2", "rssi": -56, "channel": 6, "level": "良好", "campus": true},
+      {"ssid": "Campus-Lib-B1", "rssi": -60, "channel": 6, "level": "良好", "campus": true},
+      {"ssid": "Campus-Lab-C1", "rssi": -62, "channel": 6, "level": "良好", "campus": true},
+      {"ssid": "Campus-Dorm-D1", "rssi": -74, "channel": 11, "level": "一般", "campus": true},
+      {"ssid": "Campus-Dorm-D2", "rssi": -78, "channel": 6, "level": "较弱", "campus": true},
+      {"ssid": "Campus-Hall-E1", "rssi": -71, "channel": 6, "level": "一般", "campus": true},
+      {"ssid": "Campus-Corridor-F1", "rssi": -79, "channel": 6, "level": "较弱", "campus": true},
+      {"ssid": "Guest-Hotspot-01", "rssi": -80, "channel": 6, "level": "较弱", "campus": false},
+      {"ssid": "Office-AP-02", "rssi": -84, "channel": 11, "level": "较弱", "campus": false}
+    ],
+    "channels": [
+      {"channel": 1, "ap_count": 4, "congestion": 25},
+      {"channel": 6, "ap_count": 13, "congestion": 78},
+      {"channel": 11, "ap_count": 5, "congestion": 28}
+    ],
+    "diagnosis": [
+      {"type": "弱覆盖", "severity": "关注", "message": "校园网 4/8 个 AP 信号低于 -70dBm", "channel": 0},
+      {"type": "信道拥挤", "severity": "警告", "message": "信道 6 拥挤度达 78/100，存在明显竞争", "channel": 6},
+      {"type": "同频干扰", "severity": "警告", "message": "信道 6 检测到多组 RSSI 差 <10dB 的同频干扰簇", "channel": 6}
+    ]
+  },
+  {
+    "total_ap": 24,
+    "campus_ap": 8,
+    "timestamp": 180000,
+    "temp": 25.6,
+    "humi": 51.6,
+    "aps": [
+      {"ssid": "Campus-Teach-A1", "rssi": -45, "channel": 1, "level": "优秀", "campus": true},
+      {"ssid": "Campus-Teach-A2", "rssi": -55, "channel": 6, "level": "优秀", "campus": true},
+      {"ssid": "Campus-Lib-B1", "rssi": -59, "channel": 6, "level": "良好", "campus": true},
+      {"ssid": "Campus-Lab-C1", "rssi": -61, "channel": 6, "level": "良好", "campus": true},
+      {"ssid": "Campus-Dorm-D1", "rssi": -75, "channel": 11, "level": "较弱", "campus": true},
+      {"ssid": "Campus-Dorm-D2", "rssi": -80, "channel": 6, "level": "较弱", "campus": true},
+      {"ssid": "Campus-Hall-E1", "rssi": -72, "channel": 6, "level": "一般", "campus": true},
+      {"ssid": "Campus-Corridor-F1", "rssi": -81, "channel": 6, "level": "较弱", "campus": true},
+      {"ssid": "Guest-Hotspot-01", "rssi": -79, "channel": 6, "level": "较弱", "campus": false},
+      {"ssid": "Office-AP-02", "rssi": -83, "channel": 1, "level": "较弱", "campus": false}
+    ],
+    "channels": [
+      {"channel": 1, "ap_count": 5, "congestion": 30},
+      {"channel": 6, "ap_count": 14, "congestion": 84},
+      {"channel": 11, "ap_count": 5, "congestion": 28}
+    ],
+    "diagnosis": [
+      {"type": "弱覆盖", "severity": "警告", "message": "校园网 4/8 个 AP 信号低于 -70dBm", "channel": 0},
+      {"type": "信道拥挤", "severity": "警告", "message": "信道 6 拥挤度达 84/100，建议迁移 2-3 个 AP", "channel": 6},
+      {"type": "同频干扰", "severity": "警告", "message": "信道 6 检测到 3 个高密度同频干扰 AP 簇", "channel": 6},
+      {"type": "负载不均", "severity": "关注", "message": "CH6(14) 与 CH11(5) AP 数差值 >= 3", "channel": 6}
+    ]
+  }
+]
